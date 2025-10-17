@@ -1,0 +1,15 @@
+# Web Framework
+Flask==3.0.3
+Flask-Cors==4.0.0
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# HTTP Requests
+requests==2.32.3
+
+# For working with JSON and encoding audio responses
+simplejson==3.19.2
+
+# For debugging
+Werkzeug==3.0.3
